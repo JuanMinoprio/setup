@@ -10,6 +10,12 @@
       "source": "./plugins/hook-lab",
       "description": "Test a LinkedIn hook 20 ways with a 5-persona AI jury.",
       "version": "1.0.0"
+    },
+    {
+      "name": "advisory-board",
+      "source": "https://github.com/EagleJD08/advisory-board/plugins/advisory-board",
+      "description": "6-persona AI advisory board that stress-tests your decisions before you commit.",
+      "version": "1.0.0"
     }
   ]
 }

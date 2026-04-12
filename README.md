@@ -43,6 +43,21 @@ I was spending too long guessing which hook would land. So I built a jury: 5 per
 
 ---
 
+### Advisory Board `v1.0.0`
+
+**Stress-test your decisions with a 6-persona AI advisory board.**
+
+Takes your decision, question, or proposal and runs it through 6 independent advisors — PM, CMO, CTO, CPO, Operations, and Devil's Advocate. Each evaluates from their distinct lens. You get structured feedback from all six, plus a board synthesis that surfaces the key tension and the single question you need to answer before committing.
+
+```
+/plugin install advisory-board@EagleJD08
+/advisory-board:advisory-board Your decision or question here
+```
+
+[Full docs →](https://github.com/EagleJD08/advisory-board/blob/main/plugins/advisory-board/README.md) | [Example run →](https://github.com/EagleJD08/advisory-board/blob/main/plugins/advisory-board/examples/example-run.md)
+
+---
+
 ## How Plugins Work
 
 Each plugin is a Claude Code skill — a markdown file that tells Claude how to run a specific workflow. When you install a plugin, the skill becomes available as a slash command in your Claude Code session.
