@@ -28,18 +28,18 @@ Then install any individual plugin:
 
 ## Plugins
 
-### Hook Lab `v1.0.0`
+### Hook Lab `v1.0.0` → moved
 
 **Test a LinkedIn hook 20 ways with a 5-persona AI jury.**
 
-I was spending too long guessing which hook would land. So I built a jury: 5 personas that score 20 variations of your hook across scroll-stop power, curiosity gap, specificity, emotional pull, and brand alignment. It learns which strategies win for your audience over time.
+Hook Lab now lives in its own repo: **[EagleJD08/hook-lab](https://github.com/EagleJD08/hook-lab)**.
+
+Install it directly from there:
 
 ```
+/plugin marketplace add EagleJD08/hook-lab
 /plugin install hook-lab@EagleJD08
-/hook-lab:hook-lab Your hook text here
 ```
-
-[Full docs →](./plugins/hook-lab/README.md) | [Example run →](./plugins/hook-lab/examples/example-run.md)
 
 ---
 

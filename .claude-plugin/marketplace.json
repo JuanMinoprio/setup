@@ -2,19 +2,19 @@
   "name": "EagleJD08",
   "owner": { "name": "Juan Minoprio" },
   "metadata": {
-    "description": "Juan Minoprio's marketing toolkit — Claude Code plugins for content, hooks, and audience optimization"
+    "description": "Juan Minoprio's Claude Code plugins — marketing toolkit for hooks, advisory, and audience work."
   },
   "plugins": [
     {
-      "name": "hook-lab",
-      "source": "./plugins/hook-lab",
-      "description": "Test a LinkedIn hook 20 ways with a 5-persona AI jury.",
+      "name": "advisory-board",
+      "source": "./plugins/advisory-board",
+      "description": "6-persona AI advisory board that stress-tests your decisions before you commit.",
       "version": "1.0.0"
     },
     {
-      "name": "advisory-board",
-      "source": "https://github.com/EagleJD08/advisory-board/plugins/advisory-board",
-      "description": "6-persona AI advisory board that stress-tests your decisions before you commit.",
+      "name": "hook-lab",
+      "source": "https://github.com/EagleJD08/hook-lab",
+      "description": "Test a LinkedIn hook 20 ways with a 5-persona AI jury. Now lives in its own repo.",
       "version": "1.0.0"
     }
   ]
