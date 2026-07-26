@@ -15,13 +15,13 @@ Claude Code is Anthropic's free CLI that runs Claude directly in your terminal. 
 ## Install This Marketplace
 
 ```
-/plugin marketplace add EagleJD08/claude-plugins
+/plugin marketplace add JuanMinoprio/claude-plugins
 ```
 
 Then install any individual plugin:
 
 ```
-/plugin install hook-lab@EagleJD08
+/plugin install hook-lab@JuanMinoprio
 ```
 
 ---
@@ -32,13 +32,13 @@ Then install any individual plugin:
 
 **Test a LinkedIn hook 20 ways with a 5-persona AI jury.**
 
-Hook Lab now lives in its own repo: **[EagleJD08/hook-lab](https://github.com/EagleJD08/hook-lab)**.
+Hook Lab now lives in its own repo: **[JuanMinoprio/hook-lab](https://github.com/JuanMinoprio/hook-lab)**.
 
 Install it directly from there:
 
 ```
-/plugin marketplace add EagleJD08/hook-lab
-/plugin install hook-lab@EagleJD08
+/plugin marketplace add JuanMinoprio/hook-lab
+/plugin install hook-lab@JuanMinoprio
 ```
 
 ---
@@ -50,11 +50,11 @@ Install it directly from there:
 Takes your decision, question, or proposal and runs it through 6 independent advisors — PM, CMO, CTO, CPO, Operations, and Devil's Advocate. Each evaluates from their distinct lens. You get structured feedback from all six, plus a board synthesis that surfaces the key tension and the single question you need to answer before committing.
 
 ```
-/plugin install advisory-board@EagleJD08
+/plugin install advisory-board@JuanMinoprio
 /advisory-board:advisory-board Your decision or question here
 ```
 
-[Full docs →](https://github.com/EagleJD08/advisory-board/blob/main/plugins/advisory-board/README.md) | [Example run →](https://github.com/EagleJD08/advisory-board/blob/main/plugins/advisory-board/examples/example-run.md)
+[Full docs →](https://github.com/JuanMinoprio/advisory-board/blob/main/plugins/advisory-board/README.md) | [Example run →](https://github.com/JuanMinoprio/advisory-board/blob/main/plugins/advisory-board/examples/example-run.md)
 
 ---
 
