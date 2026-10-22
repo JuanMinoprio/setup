@@ -58,7 +58,7 @@ None of these plugins needs an API key, token, or account. They run inside your 
 
 I'm Juan Minoprio. I build AI tools and workflows for marketing teams: systems like these, scoped to your stack, your data, and your compliance rules.
 
-**[Start a conversation](https://juanminoprio.com/?utm_source=github&utm_medium=readme&utm_campaign=claude-plugins#contact)** or email hello@juanminoprio.com.
+**[Start a conversation](https://juanminoprio.com/inquire?utm_source=github&utm_medium=readme&utm_campaign=claude-plugins)** or email hello@juanminoprio.com.
 
 ---
 
