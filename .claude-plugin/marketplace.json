@@ -1,21 +1,27 @@
 {
   "name": "JuanMinoprio",
-  "owner": { "name": "Juan Minoprio" },
+  "owner": { "name": "Juan Minoprio", "url": "https://juanminoprio.com" },
   "metadata": {
-    "description": "Juan Minoprio's Claude Code plugins — marketing toolkit for hooks, advisory, and audience work."
+    "description": "Juan Minoprio's free marketing toolkit for Claude Code: AEO scoring, hook testing, and decision stress-tests. Each plugin is pulled from its own repo."
   },
   "plugins": [
     {
-      "name": "advisory-board",
-      "source": "./plugins/advisory-board",
-      "description": "6-persona AI advisory board that stress-tests your decisions before you commit.",
-      "version": "1.0.0"
+      "name": "aeo-scorer",
+      "source": { "source": "git-subdir", "url": "JuanMinoprio/aeo-scorer", "path": "plugins/aeo-scorer" },
+      "description": "Score content on a 6-dimension, 100-point AEO rubric calibrated against 37 cited 2026 studies.",
+      "homepage": "https://github.com/JuanMinoprio/aeo-scorer"
     },
     {
       "name": "hook-lab",
-      "source": "https://github.com/JuanMinoprio/hook-lab",
-      "description": "Test a LinkedIn hook 20 ways with a 5-persona AI jury. Now lives in its own repo.",
-      "version": "1.0.0"
+      "source": { "source": "git-subdir", "url": "JuanMinoprio/hook-lab", "path": "plugins/hook-lab" },
+      "description": "Test a LinkedIn hook 20 ways with a 5-persona AI jury.",
+      "homepage": "https://github.com/JuanMinoprio/hook-lab"
+    },
+    {
+      "name": "advisory-board",
+      "source": { "source": "git-subdir", "url": "JuanMinoprio/advisory-board", "path": "plugins/advisory-board" },
+      "description": "6-persona AI advisory board that stress-tests your decisions before you commit.",
+      "homepage": "https://github.com/JuanMinoprio/advisory-board"
     }
   ]
 }
