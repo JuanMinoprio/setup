@@ -8,11 +8,9 @@ More about me and what I'm building: [juanminoprio.com](https://juanminoprio.com
 
 ## The skills
 
-| Skill | What it does | Use it when |
-|-------|--------------|-------------|
-| [`/grill`](skills/grill/SKILL.md) | The agent interviews you, one question at a time, until you both agree on the plan. | Before any build, so the agent makes what you actually want. |
-| [`/handoff`](skills/handoff/SKILL.md) | Turns the conversation into a briefing doc another agent can pick up cold. | A session gets long, or you switch tools. |
-| [`/advisory-board`](skills/advisory-board/README.md) | Six advisors (PM, CMO, CTO, CPO, Operations, Devil's Advocate) stress-test your decision. Then the board names the one question you must answer. | Before a decision that costs real time, money or reputation. |
+- **[`/grill`](skills/grill/SKILL.md)**: the agent interviews you, one question at a time, until you both agree on the plan. Use it before any build, so the agent makes what you actually want.
+- **[`/handoff`](skills/handoff/SKILL.md)**: turns the conversation into a briefing doc another agent can pick up cold. Use it when a session gets long, or you switch tools.
+- **[`/advisory-board`](skills/advisory-board/README.md)**: six advisors (PM, CMO, CTO, CPO, Operations, Devil's Advocate) stress-test your decision, then name the one question you must answer. Use it before a decision that costs real time, money or reputation.
 
 Grill and Handoff are adapted from [Matt Pocock's skills](https://github.com/mattpocock/skills) (MIT). Go read his repo too.
 
