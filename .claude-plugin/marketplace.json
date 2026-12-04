@@ -1,21 +1,19 @@
 {
   "name": "JuanMinoprio",
-  "owner": { "name": "Juan Minoprio" },
+  "owner": {
+    "name": "Juan Minoprio",
+    "url": "https://juanminoprio.com"
+  },
   "metadata": {
-    "description": "Juan Minoprio's Claude Code plugins — marketing toolkit for hooks, advisory, and audience work."
+    "description": "Juan Minoprio's AI setup: the skills he uses every day, free to copy."
   },
   "plugins": [
     {
-      "name": "advisory-board",
-      "source": "./plugins/advisory-board",
-      "description": "6-persona AI advisory board that stress-tests your decisions before you commit.",
-      "version": "1.0.0"
-    },
-    {
-      "name": "hook-lab",
-      "source": "https://github.com/JuanMinoprio/hook-lab",
-      "description": "Test a LinkedIn hook 20 ways with a 5-persona AI jury. Now lives in its own repo.",
-      "version": "1.0.0"
+      "name": "juan-setup",
+      "source": "./",
+      "description": "Grill, Handoff and Advisory Board: the skills Juan Minoprio uses every day.",
+      "category": "productivity",
+      "keywords": ["skills", "grilling", "handoff", "advisory-board", "decisions"]
     }
   ]
 }

@@ -20,9 +20,9 @@ User's decision or question: $ARGUMENTS
 **Otherwise:** Check for a personal config at `~/.claude/data/advisory-board/config.md`.
 
 - **If it exists**: Read it. Check the `schema_version` field in the frontmatter.
-  - If `schema_version` is missing or not `1`: Stop and prompt — "Your Advisory Board config is from an older version. Run `/advisory-board:advisory-board setup` to migrate — it takes 2 minutes." Then halt.
+  - If `schema_version` is missing or not `1`: Stop and prompt — "Your Advisory Board config is from an older version. Run `/advisory-board setup` to migrate — it takes 2 minutes." Then halt.
   - If `schema_version: 1`: Proceed. Use this as CONFIG.
-- **If it does not exist**: Read `config.default.md` from the same directory as this SKILL.md. Use it as CONFIG. Note for the user at the end of the output: *"Tip: Run `/advisory-board:advisory-board setup` to tune your board to your specific company, stage, and goals (2 min). A calibrated board gives sharper advice."*
+- **If it does not exist**: Read `config.default.md` from the same directory as this SKILL.md. Use it as CONFIG. Note for the user at the end of the output: *"Tip: Run `/advisory-board setup` to tune your board to your specific company, stage, and goals (2 min). A calibrated board gives sharper advice."*
 
 From CONFIG, extract and hold in memory:
 - **USER_NAME** — the name field (default: "there")
@@ -51,7 +51,7 @@ Collect 5 answers — ask one at a time. Wait for each response before asking th
 After collecting all 5 answers:
 1. Synthesize 6 board member personas calibrated to their context. Use the default board structure as a base, but adjust each advisor's framing, examples, and challenge style to reflect the user's industry, stage, and stated challenges. Make each persona vivid and specific.
 2. Write the complete config to `~/.claude/data/advisory-board/config.md` using the format defined in `config.default.md` (same schema, user values substituted).
-3. Confirm: "Setup complete, [name]! Your board is now calibrated for [company] at the [stage] stage. Run `/advisory-board:advisory-board [your decision or question]` to bring them in."
+3. Confirm: "Setup complete, [name]! Your board is now calibrated for [company] at the [stage] stage. Run `/advisory-board [your decision or question]` to bring them in."
 
 ---
 
