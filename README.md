@@ -1,93 +1,60 @@
-# Juan Minoprio's Claude Code Plugins
+# Juan's AI setup
 
-Marketing tools I built to solve my own problems — packaged as Claude Code plugins so you can run them in your own workflow.
+The skills I use every day with AI agents. Free to copy, change and make your own.
 
----
+I'm Juan Minoprio, a marketer who builds. Each skill is one markdown file your agent reads. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and most other agents.
 
-## What is Claude Code?
+More about me and what I'm building: [juanminoprio.com](https://juanminoprio.com)
 
-Claude Code is Anthropic's free CLI that runs Claude directly in your terminal. It's not a chatbot in a browser tab — it's an AI that reads your files, runs commands, and takes actions. You install it once, and then you can run any plugin from anywhere.
+## The skills
 
-[Install Claude Code](https://docs.anthropic.com/claude/claude-code) — takes about 2 minutes.
+- **[`/grill`](skills/grill/SKILL.md)**: the agent interviews you, one question at a time, until you both agree on the plan. Use it before any build, so the agent makes what you actually want.
+- **[`/handoff`](skills/handoff/SKILL.md)**: turns the conversation into a briefing doc another agent can pick up cold. Use it when a session gets long, or you switch tools.
+- **[`/advisory-board`](skills/advisory-board/README.md)**: six advisors (PM, CMO, CTO, CPO, Operations, Devil's Advocate) stress-test your decision, then name the one question you must answer. Use it before a decision that costs real time, money or reputation.
 
----
+Grill and Handoff are adapted from [Matt Pocock's skills](https://github.com/mattpocock/skills) (MIT). Go read his repo too.
 
-## Install This Marketplace
+## Install
 
-```
-/plugin marketplace add JuanMinoprio/claude-plugins
-```
-
-Then install any individual plugin:
+### Claude Code
 
 ```
-/plugin install hook-lab@JuanMinoprio
+/plugin marketplace add JuanMinoprio/setup
+/plugin install juan-setup@JuanMinoprio
 ```
 
----
+Paste both lines into Claude Code. Updates arrive with `/plugin update`.
 
-## Plugins
+### Any other agent
 
-### Hook Lab `v1.0.0` → moved
-
-**Test a LinkedIn hook 20 ways with a 5-persona AI jury.**
-
-Hook Lab now lives in its own repo: **[JuanMinoprio/hook-lab](https://github.com/JuanMinoprio/hook-lab)**.
-
-Install it directly from there:
-
-```
-/plugin marketplace add JuanMinoprio/hook-lab
-/plugin install hook-lab@JuanMinoprio
+```bash
+npx skills@latest add JuanMinoprio/setup
 ```
 
----
+This uses the open [`skills`](https://github.com/vercel-labs/skills) installer. It finds the agents on your computer and asks where to put the skills. Add `-g` to install for every project, or `-a <agent>` (for example `-a cursor`) to pick one agent.
 
-### Advisory Board `v1.0.0`
+### No terminal
 
-**Stress-test your decisions with a 6-persona AI advisory board.**
-
-Takes your decision, question, or proposal and runs it through 6 independent advisors — PM, CMO, CTO, CPO, Operations, and Devil's Advocate. Each evaluates from their distinct lens. You get structured feedback from all six, plus a board synthesis that surfaces the key tension and the single question you need to answer before committing.
+Copy this into any AI chat:
 
 ```
-/plugin install advisory-board@JuanMinoprio
-/advisory-board:advisory-board Your decision or question here
+Install Juan Minoprio's free AI setup from https://github.com/JuanMinoprio/setup.
+It uses the open Agent Skills format: put each folder in skills/ where you load skills, and follow the rules in AGENTS.md.
+Tell me what you installed, and ask before you change any of my settings.
 ```
 
-[Full docs →](https://github.com/JuanMinoprio/advisory-board/blob/main/plugins/advisory-board/README.md) | [Example run →](https://github.com/JuanMinoprio/advisory-board/blob/main/plugins/advisory-board/examples/example-run.md)
+Or download the repo as a zip, and copy the folders in `skills/` to wherever your agent loads skills.
 
----
+## How I work
 
-## How Plugins Work
+[AGENTS.md](AGENTS.md) holds the rules I give every agent, and which model I use for which job. Take what helps.
 
-Each plugin is a Claude Code skill — a markdown file that tells Claude how to run a specific workflow. When you install a plugin, the skill becomes available as a slash command in your Claude Code session.
+## Make them yours
 
-Plugins store personal config locally (in `~/.claude/data/[plugin-name]/`) so your settings persist across sessions without any cloud sync. You own your data.
-
----
-
-## Plugin Structure
-
-```
-plugins/[plugin-name]/
-├── .claude-plugin/plugin.json    — plugin manifest
-├── skills/[plugin-name]/
-│   ├── SKILL.md                  — the skill Claude runs
-│   └── config.default.md        — bundled defaults
-├── examples/example-run.md      — annotated sample output
-└── README.md                    — usage docs
-```
-
-The critical structural rule: `skills/` lives at the **plugin root**, not inside `.claude-plugin/`. This is the most common footgun when building Claude Code plugins.
-
----
-
-## Feedback
-
-If you try any of these, I'd love to know how it goes. [DM me on LinkedIn](https://www.linkedin.com/in/juanminoprio/) or open an issue.
-
----
+Fork the repo, edit any `SKILL.md`, and install from your fork. A skill is just instructions, so change the wording until it sounds like you.
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+[MIT](LICENSE). Grill and Handoff keep Matt Pocock's MIT notice in [NOTICE.md](NOTICE.md).
+
+Questions or ideas? [Message me on LinkedIn](https://www.linkedin.com/in/juanminoprio/).

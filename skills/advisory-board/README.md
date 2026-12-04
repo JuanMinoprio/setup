@@ -8,21 +8,14 @@ Advisory Board takes your decision, question, or proposal and runs it through 6 
 
 ## Install
 
-Two commands in Claude Code. No Terminal required.
-
-```
-/plugin marketplace add JuanMinoprio/claude-plugins
-/plugin install advisory-board@JuanMinoprio
-```
-
-Don't have Claude Code yet? It's a free CLI that runs Claude directly in your terminal. [Install it here](https://docs.anthropic.com/claude/claude-code) — takes 2 minutes.
+Advisory Board ships with the rest of my setup. See the [install steps](../../README.md#install) for Claude Code, Codex, Cursor and other agents.
 
 ---
 
 ## Usage
 
 ```
-/advisory-board:advisory-board Your decision or question here
+/advisory-board Your decision or question here
 ```
 
 **First run** uses bundled generic board members — no setup needed. Works immediately.
@@ -30,7 +23,7 @@ Don't have Claude Code yet? It's a free CLI that runs Claude directly in your te
 **To personalize** (recommended after your first run):
 
 ```
-/advisory-board:advisory-board setup
+/advisory-board setup
 ```
 
 This walks you through 5 questions and calibrates the board to your specific company, stage, and goals. A board that knows your context gives sharper, more specific advice.
@@ -68,7 +61,7 @@ This walks you through 5 questions and calibrates the board to your specific com
 
 ## Board Setup
 
-The opt-in `/advisory-board:advisory-board setup` flow asks 5 questions:
+The opt-in `/advisory-board setup` flow asks 5 questions:
 
 1. Your name
 2. Company/project name + one sentence on what it does
@@ -109,13 +102,11 @@ See [`examples/example-run.md`](examples/example-run.md) for a full annotated ru
 ## Files
 
 ```
-plugins/advisory-board/
-├── .claude-plugin/plugin.json          — plugin manifest
-├── skills/advisory-board/
-│   ├── SKILL.md                        — the skill (what Claude runs)
-│   └── config.default.md              — bundled defaults for first run
-├── examples/example-run.md            — annotated sample output
-└── README.md                          — this file
+skills/advisory-board/
+├── SKILL.md              — the skill (what your agent runs)
+├── config.default.md     — bundled defaults for first run
+├── examples/example-run.md — annotated sample output
+└── README.md             — this file
 ```
 
 **User config** (created on setup, stored locally):
